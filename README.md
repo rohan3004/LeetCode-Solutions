@@ -145,6 +145,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/rohan3004/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2244-number-of-laser-beams-in-a-bank](https://github.com/rohan3004/LeetCode-Solutions/tree/master/2244-number-of-laser-beams-in-a-bank) |
 | [2260-divide-a-string-into-groups-of-size-k](https://github.com/rohan3004/LeetCode-Solutions/tree/master/2260-divide-a-string-into-groups-of-size-k) |
+| [2262-total-appeal-of-a-string](https://github.com/rohan3004/LeetCode-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2292-counting-words-with-a-given-prefix](https://github.com/rohan3004/LeetCode-Solutions/tree/master/2292-counting-words-with-a-given-prefix) |
 | [2300-construct-string-with-repeat-limit](https://github.com/rohan3004/LeetCode-Solutions/tree/master/2300-construct-string-with-repeat-limit) |
 | [2301-match-substring-after-replacement](https://github.com/rohan3004/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
@@ -848,6 +849,7 @@
 | [2215-finding-3-digit-even-numbers](https://github.com/rohan3004/LeetCode-Solutions/tree/master/2215-finding-3-digit-even-numbers) |
 | [2220-find-all-possible-recipes-from-given-supplies](https://github.com/rohan3004/LeetCode-Solutions/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/rohan3004/LeetCode-Solutions/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
+| [2262-total-appeal-of-a-string](https://github.com/rohan3004/LeetCode-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/rohan3004/LeetCode-Solutions/tree/master/2274-keep-multiplying-found-values-by-two) |
 | [2295-replace-elements-in-an-array](https://github.com/rohan3004/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2300-construct-string-with-repeat-limit](https://github.com/rohan3004/LeetCode-Solutions/tree/master/2300-construct-string-with-repeat-limit) |
@@ -1319,6 +1321,7 @@
 | [2147-number-of-ways-to-divide-a-long-corridor](https://github.com/rohan3004/LeetCode-Solutions/tree/master/2147-number-of-ways-to-divide-a-long-corridor) |
 | [2164-two-best-non-overlapping-events](https://github.com/rohan3004/LeetCode-Solutions/tree/master/2164-two-best-non-overlapping-events) |
 | [2262-solving-questions-with-brainpower](https://github.com/rohan3004/LeetCode-Solutions/tree/master/2262-solving-questions-with-brainpower) |
+| [2262-total-appeal-of-a-string](https://github.com/rohan3004/LeetCode-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2267-minimum-difference-in-sums-after-removal-of-elements](https://github.com/rohan3004/LeetCode-Solutions/tree/master/2267-minimum-difference-in-sums-after-removal-of-elements) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/rohan3004/LeetCode-Solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2395-longest-binary-subsequence-less-than-or-equal-to-k](https://github.com/rohan3004/LeetCode-Solutions/tree/master/2395-longest-binary-subsequence-less-than-or-equal-to-k) |
